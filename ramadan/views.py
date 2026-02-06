@@ -7,7 +7,7 @@ from datetime import date
 from django.shortcuts import render
 from .models import RamadanCalendar, City
 
-# test
+# test uchun
 def main_page(request):
     today = date.today()
 
